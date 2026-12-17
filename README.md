@@ -1,0 +1,1 @@
+Prototipo no oficial. Subir index.json y modules/ a la raíz de un repositorio público. Probar en Synthetiq. API real no verificada; los hosts CDN de imágenes podrían requerir añadirlos a allowedHosts y regenerar hashes. Utilizar solo para contenido autorizado.

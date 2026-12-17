@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "repository": {
+    "id": "community.manhwaweb",
+    "name": "ManhwaWeb Community",
+    "owner": "Community",
+    "homepage": "https://manhwaweb.com",
+    "universalLink": "https://manhwaweb.com"
+  },
+  "modules": [
+    {
+      "id": "manhwaweb-community",
+      "familyID": "manhwaweb-community",
+      "name": "ManhwaWeb (Español)",
+      "version": "0.1.0",
+      "language": "es",
+      "contentType": "pageImages",
+      "contentRating": "unknown",
+      "releaseTrack": "beta",
+      "status": "active",
+      "icon": {
+        "path": "modules/manhwaweb/icon.png",
+        "sha256": "aa7b57aa9ca3855e13ca92a63748d2e8d2fd43934b49b0417083f0d3f6046109"
+      },
+      "manifest": {
+        "path": "modules/manhwaweb/manifest.json",
+        "sha256": "bc87558f0fc2ffc9936bcce664bc88f2a047f95949003f7d6490edd5c37c6d9c"
+      }
+    }
+  ]
+}
