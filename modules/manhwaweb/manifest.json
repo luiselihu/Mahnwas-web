@@ -46,5 +46,6 @@
     "authorizationURL": null,
     "licenseName": null,
     "licenseURL": null
-  }
+  },
+  "legacyIDs": []
 }
