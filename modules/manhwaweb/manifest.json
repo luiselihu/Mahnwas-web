@@ -1,0 +1,50 @@
+{
+  "id": "manhwaweb-community",
+  "familyID": "manhwaweb-community",
+  "name": "ManhwaWeb (Español)",
+  "version": "0.1.0",
+  "language": "es",
+  "contentType": "pageImages",
+  "contentRating": "unknown",
+  "releaseTrack": "beta",
+  "status": "active",
+  "icon": {
+    "path": "modules/manhwaweb/icon.png",
+    "sha256": "aa7b57aa9ca3855e13ca92a63748d2e8d2fd43934b49b0417083f0d3f6046109"
+  },
+  "contractVersion": 1,
+  "minimumAppVersion": "1.0.0",
+  "baseURL": "https://manhwaweb.com",
+  "universalLink": "https://manhwaweb.com",
+  "allowedHosts": [
+    "manhwaweb.com",
+    "api.manhwaweb.com",
+    "www.manhwaweb.com"
+  ],
+  "capabilities": [
+    "search",
+    "details",
+    "chapters",
+    "images",
+    "popular",
+    "discovery"
+  ],
+  "entry": {
+    "path": "modules/manhwaweb/index.js",
+    "sha256": "1cb74463c4c217ebb955901d2ccd7f766dbae7777d2f262220da82513559212f"
+  },
+  "limits": {
+    "cacheTTLSeconds": 300,
+    "maxConcurrentRequests": 2,
+    "maxResponseBytes": 2097152,
+    "maxScriptBytes": 524288,
+    "timeoutMilliseconds": 30000
+  },
+  "attribution": {
+    "author": "Community prototype",
+    "website": "https://manhwaweb.com",
+    "authorizationURL": null,
+    "licenseName": null,
+    "licenseURL": null
+  }
+}
