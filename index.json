@@ -1,6 +1,5 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T02:19:00Z",
   "repository": {
     "id": "community.manhwaweb",
     "name": "ManhwaWeb Community",
@@ -25,8 +24,9 @@
       },
       "manifest": {
         "path": "modules/manhwaweb/manifest.json",
-        "sha256": "bc87558f0fc2ffc9936bcce664bc88f2a047f95949003f7d6490edd5c37c6d9c"
+        "sha256": "79275b9c44f64d8d63cbc224463f47755b7e4d2b8cb54f13e489d1b7e5980fb6"
       }
     }
-  ]
+  ],
+  "generatedAt": "2026-12-17T02:23:00Z"
 }
